@@ -1,2 +1,2 @@
 ﻿# Feladat_20261127
- Kipróbálom az együttműködést
+ Kipróbálom az együttműködést mégegyszer
